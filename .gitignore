@@ -1,0 +1,91 @@
+Python bytecode
+
+pycache/
+*.py[cod]
+*$py.class
+
+Virtual environment
+
+venv/
+env/
+.venv/
+ENV/
+
+IDE settings
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+OS / editor junk
+
+.DS_Store
+Thumbs.db
+
+Logs and caches
+
+*.log
+*.pid
+*.seed
+*.out
+*.bak
+*.swp
+
+Selenium / ChromeDriver
+
+chromedriver
+chromedriver.exe
+
+Outputs
+
+outputs/
+new.csv
+new.xlsx
+
+Jupyter notebooks checkpoints (if you use notebooks)
+
+.ipynb_checkpoints
+
+PyInstaller / build
+
+build/
+dist/
+*.spec
+
+Environment files
+
+.env
+*.env
+
+Temporary
+
+tmp/
+temp/
+*.tmp
+
+Docker / containers
+
+*.dockerfile
+docker-compose.override.yml
+
+pytest / coverage
+
+.coverage
+.cache/
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+VSCode launch
+
+.vscode/launch.json
+
+System / backup
+
+*.bak
+*.orig
+*.old
+*.save
